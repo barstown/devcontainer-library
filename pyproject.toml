@@ -7,7 +7,7 @@ dependencies = [
     "ansible-core==2.22.1",
     "ansible-lint==26.11.1",
     "paramiko==5.1.0",
-    "passlib==1.9.5",
+    "passlib==1.9.6",
     "pyVim==3.0.3",
     "pyvmomi==9.1.2.0",
     "pywinrm==0.5.0",
